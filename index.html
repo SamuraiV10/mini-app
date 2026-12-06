@@ -93,28 +93,45 @@ body{background:var(--bg);color:var(--tx);font:15px/1.3 system-ui,-apple-system,
 .an{width:min(var(--bs),calc(100vw - 20px));background:var(--card);border-radius:12px;padding:12px;font-size:13px}
 .an h3{font-size:15px}
 .an .sub{color:var(--hint);font-size:12px;margin:2px 0 8px}
-.an .grid{display:grid;grid-template-columns:1fr 60px 60px;align-items:center;row-gap:6px;column-gap:4px}
-.an .grid>*{min-width:0}
-.an .hd{font-weight:600;font-size:12px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.an .rt{font:700 17px/1.1 system-ui;text-align:center;color:var(--acc);white-space:nowrap}
-.an .rt.na{font:500 11px/1.15 system-ui;color:var(--hint);white-space:normal}
-.an .lbl{font-size:12.5px;line-height:1.2}
-.an .num{text-align:center;font-weight:600}
-.an hr{border:0;height:1px;background:var(--bg);margin:10px 0 8px}
-.an .ml{line-height:1.9;font-size:14px}
-.an .mn{color:var(--hint);margin:0 2px 0 8px}
-.an .mv{padding:1px 5px;border-radius:6px;font-weight:500;white-space:nowrap}
-.an .mv[data-ply]{cursor:pointer}
-.an .mv.c-brilliant{color:#12a59b}.an .mv.c-great{color:#3f7fe0}.an .mv.c-inaccuracy{color:#c98a06}
-.an .mv.c-mistake{color:#dc7418}.an .mv.c-blunder{color:var(--red)}
-.an .mv.on{background:var(--acc);color:var(--acct)}
+.an .pbar{height:6px;border-radius:3px;background:var(--bg);overflow:hidden;margin:6px 0 2px}
+.an .pbar i{display:block;height:100%;background:var(--acc);border-radius:3px;transition:width .3s}
+.an .asum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 8px}
+.an .acard{background:var(--bg);border-radius:10px;padding:8px 10px;min-width:0}
+.an .aname{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.an .arate{font:800 20px/1.25 system-ui;color:var(--acc)}
+.an .arate.na{font:600 11px/1.5 system-ui;color:var(--hint)}
+.an .aacc{font-size:11.5px;color:var(--hint);margin-bottom:4px}
+.an .achips{display:flex;flex-wrap:wrap;gap:4px}
+.an .kc{display:inline-flex;align-items:center;gap:3px;border-radius:6px;padding:2px 6px;font:700 11px system-ui;color:#fff}
+.an .legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin:8px 0;padding:8px 10px;background:var(--bg);border-radius:10px}
+.an .lg{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--hint)}
+.an .dot{width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font:800 8px system-ui;color:#fff;flex:none}
+.an .cur{background:var(--bg);border-radius:10px;padding:9px 10px;margin:6px 0 8px}
+.an .curhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.an .pill{display:inline-flex;align-items:center;gap:5px;border-radius:8px;padding:4px 9px;font:700 12px system-ui;color:#fff}
+.an .curhead b{font-size:15px}
+.an .curev{font-size:12px;color:var(--hint);margin-left:auto}
+.an .pvrow{font-size:12px;color:var(--hint);margin-top:6px;line-height:1.4}
+.an .betrow{font-size:12.5px;margin-top:4px;font-weight:600}
 .an .note{margin-top:8px;min-height:1.3em;font-weight:600}
-.an .chips{display:flex;gap:6px;margin:4px 0 2px;flex-wrap:wrap}
+.an .chips{display:flex;gap:6px;margin:6px 0 2px;flex-wrap:wrap}
 .an .chip{border:0;border-radius:8px;padding:5px 10px;background:var(--bg);color:var(--tx);font:600 12px system-ui;cursor:pointer}
 .an .chip.on{background:var(--acc);color:var(--acct)}
-.an .evrow{margin-top:6px;font-size:13px}
-.an .evrow b{color:var(--acc)}
-.an .pvrow{font-size:12px;color:var(--hint);margin-top:2px;line-height:1.4}
+.an hr{border:0;height:1px;background:var(--bg);margin:10px 0 8px}
+.an .ml{line-height:2.1;font-size:14px}
+.an .mn{color:var(--hint);margin:0 2px 0 8px}
+.an .mv{display:inline-flex;align-items:center;gap:3px;padding:1px 6px;border-radius:7px;font-weight:600;white-space:nowrap}
+.an .mv i{font-style:normal;font-size:11px;font-weight:800}
+.an .mv[data-ply]{cursor:pointer}
+.an .mv.c-brilliant{color:#12a59b}.an .mv.c-great{color:#3f7fe0}
+.an .mv.c-best{color:#3f9b2e}.an .mv.c-good{color:#79ab3d}
+.an .mv.c-inaccuracy{color:#c98a06}.an .mv.c-mistake{color:#dc7418}.an .mv.c-blunder{color:#d8413c}
+.an .mv.on{background:var(--acc)!important;color:var(--acct)!important}
+.an .mv.on i{color:var(--acct)!important}
+.sfxrow{display:flex;align-items:center;gap:8px;padding:4px 0}
+.sfxrow>span{flex:1;font-size:13.5px}
+.sfxrow select{max-width:112px;padding:5px 6px;border-radius:8px;border:1px solid var(--bg);background:var(--card);color:var(--tx);font:600 13px system-ui}
+.pvbtn{border:0;border-radius:8px;background:var(--bg);width:32px;height:28px;cursor:pointer;font-size:12px;color:var(--tx);flex:none}
 
 /* меню шестерёнки */
 #gear{position:absolute;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;
@@ -193,6 +210,7 @@ body{background:var(--bg);color:var(--tx);font:15px/1.3 system-ui,-apple-system,
           <label class="srow"><span>Громкость</span><input type="range" id="s_volume" min="0" max="100" step="5"></label>
           <label class="srow"><span>Анимация ходов</span><span class="sw"><input type="checkbox" id="s_anim"><i></i></span></label>
         </div>
+        <div class="ggroup"><div class="glab">Звуки событий</div><div id="sfx"></div></div>
         <div class="ggroup"><div class="glab">Ходы</div>
           <label class="srow"><span>Премув (ход на ход соперника)</span><span class="sw"><input type="checkbox" id="s_premove"><i></i></span></label>
           <label class="srow"><span>Серия премувов</span><span class="sw"><input type="checkbox" id="s_prechain"><i></i></span></label>
@@ -274,6 +292,19 @@ function applySettings() {
 }
 
 // ============ звуки: синтез через Web Audio, внешних файлов не нужно ============
+// Пакеты звучания: на каждое событие (ход, взятие, шах…) можно выбрать свой пакет.
+const SFX_PACKS = [
+  {id:'wood',  name:'Дерево'},
+  {id:'soft',  name:'Мягкий'},
+  {id:'sharp', name:'Резкий'},
+  {id:'retro', name:'Ретро'},
+  {id:'glass', name:'Стекло'},
+];
+const SFX_EVENTS = [
+  {id:'move', name:'Ход'}, {id:'capture', name:'Взятие'}, {id:'check', name:'Шах'},
+  {id:'start', name:'Начало партии'}, {id:'win', name:'Победа'}, {id:'lose', name:'Поражение'},
+  {id:'draw', name:'Ничья'}, {id:'ping', name:'Уведомление'},
+];
 const Snd = (() => {
   let ctx = null, master = null, vol = DEF_SET.volume;
   function ensure() {
@@ -310,28 +341,88 @@ const Snd = (() => {
     n.connect(f); f.connect(g); g.connect(master);
     n.start(t0); n.stop(t0 + dur + 0.03);
   }
+  const R = {
+    wood: {
+      move:    t => { noise(t, .05, .5, 1800, .8); tone(240, t, .07, .12, 'sine', 170); },
+      capture: t => { noise(t, .03, .8, 900, .7); noise(t + .045, .06, .4, 2600, 1.2); tone(140, t, .1, .22, 'triangle', 90); },
+      check:   t => { tone(880, t, .09, .14, 'square'); tone(1175, t + .1, .12, .14, 'square'); },
+      start:   t => [392, 523, 659].forEach((f, i) => tone(f, t + i * .09, .12, .13, 'triangle')),
+      win:     t => [523, 659, 784, 1047].forEach((f, i) => tone(f, t + i * .1, .16, .13, 'triangle')),
+      lose:    t => [392, 330, 262, 196].forEach((f, i) => tone(f, t + i * .12, .18, .12, 'sine')),
+      draw:    t => { tone(494, t, .13, .12, 'triangle'); tone(494, t + .18, .2, .12, 'triangle'); },
+      ping:    t => tone(740, t, .1, .11, 'sine', 950),
+    },
+    soft: {
+      move:    t => { noise(t, .04, .3, 1100, .6); tone(200, t, .1, .09, 'sine', 150); },
+      capture: t => { noise(t, .04, .45, 650, .6); tone(110, t, .16, .16, 'sine', 80); },
+      check:   t => { tone(660, t, .14, .09, 'sine'); tone(880, t + .16, .16, .09, 'sine'); },
+      start:   t => [330, 415, 494].forEach((f, i) => tone(f, t + i * .11, .16, .1, 'sine')),
+      win:     t => [392, 494, 587, 784].forEach((f, i) => tone(f, t + i * .12, .2, .1, 'sine')),
+      lose:    t => [330, 294, 247, 196].forEach((f, i) => tone(f, t + i * .15, .22, .09, 'sine')),
+      draw:    t => { tone(440, t, .18, .09, 'sine'); tone(440, t + .24, .26, .09, 'sine'); },
+      ping:    t => tone(600, t, .14, .09, 'sine', 760),
+    },
+    sharp: {
+      move:    t => { noise(t, .03, .7, 2400, 1.0); tone(300, t, .05, .11, 'square', 200); },
+      capture: t => { noise(t, .02, .9, 1400, .8); noise(t + .05, .04, .5, 3200, 1.5); tone(160, t, .08, .18, 'sawtooth', 100); },
+      check:   t => { tone(990, t, .08, .12, 'square'); tone(1320, t + .09, .1, .12, 'square'); },
+      start:   t => [523, 659, 784].forEach((f, i) => tone(f, t + i * .08, .1, .11, 'square')),
+      win:     t => [659, 784, 988, 1319].forEach((f, i) => tone(f, t + i * .09, .13, .11, 'square')),
+      lose:    t => [440, 349, 277, 220].forEach((f, i) => tone(f, t + i * .11, .15, .11, 'square')),
+      draw:    t => { tone(554, t, .12, .1, 'square'); tone(554, t + .16, .18, .1, 'square'); },
+      ping:    t => tone(880, t, .09, .1, 'square', 1175),
+    },
+    retro: {
+      move:    t => tone(523, t, .06, .09, 'square'),
+      capture: t => { tone(392, t, .05, .09, 'square'); tone(196, t + .05, .08, .11, 'square'); },
+      check:   t => { tone(880, t, .07, .09, 'square'); tone(440, t + .08, .07, .09, 'square'); tone(880, t + .16, .07, .09, 'square'); },
+      start:   t => [262, 330, 392, 523].forEach((f, i) => tone(f, t + i * .08, .08, .09, 'square')),
+      win:     t => [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, t + i * .08, .09, .09, 'square')),
+      lose:    t => [392, 330, 262, 196].forEach((f, i) => tone(f, t + i * .1, .11, .09, 'square')),
+      draw:    t => { tone(440, t, .1, .09, 'square'); tone(440, t + .14, .1, .09, 'square'); },
+      ping:    t => tone(1047, t, .07, .09, 'square'),
+    },
+    glass: {
+      move:    t => { tone(1250, t, .05, .06, 'sine'); tone(1875, t + .01, .05, .035, 'sine'); },
+      capture: t => { tone(900, t, .09, .07, 'sine'); tone(1350, t + .05, .14, .05, 'sine'); },
+      check:   t => { tone(1568, t, .12, .07, 'sine'); tone(2093, t + .14, .16, .05, 'sine'); },
+      start:   t => [784, 988, 1175].forEach((f, i) => tone(f, t + i * .1, .14, .06, 'sine')),
+      win:     t => [784, 988, 1175, 1568].forEach((f, i) => tone(f, t + i * .11, .18, .06, 'sine')),
+      lose:    t => [659, 554, 440, 330].forEach((f, i) => tone(f, t + i * .14, .2, .06, 'sine')),
+      draw:    t => { tone(880, t, .14, .06, 'sine'); tone(880, t + .2, .24, .06, 'sine'); },
+      ping:    t => tone(1200, t, .09, .06, 'sine', 1500),
+    },
+  };
   const on = () => settings.sounds && ensure();
+  const packOf = ev => (settings.sfx && settings.sfx[ev]) || 'wood';
+  function play(ev, forcedPack) {
+    if (!on()) return;
+    const rec = R[forcedPack || packOf(ev)] || R.wood;
+    rec[ev](ctx.currentTime);
+  }
   return {
     unlock() { ensure(); },
     volume(v) { vol = v; if (master) master.gain.value = v * 0.9; },
-    move()    { if (!on()) return; const t = ctx.currentTime; noise(t, .05, .5, 1800, .8); tone(240, t, .07, .12, 'sine', 170); },
-    capture() { if (!on()) return; const t = ctx.currentTime; noise(t, .03, .8, 900, .7); noise(t + .045, .06, .4, 2600, 1.2); tone(140, t, .1, .22, 'triangle', 90); },
-    check()   { if (!on()) return; const t = ctx.currentTime; tone(880, t, .09, .14, 'square'); tone(1175, t + .1, .12, .14, 'square'); },
-    start()   { if (!on()) return; const t = ctx.currentTime; [392, 523, 659].forEach((f, i) => tone(f, t + i * .09, .12, .13, 'triangle')); },
-    win()     { if (!on()) return; const t = ctx.currentTime; [523, 659, 784, 1047].forEach((f, i) => tone(f, t + i * .1, .16, .13, 'triangle')); },
-    lose()    { if (!on()) return; const t = ctx.currentTime; [392, 330, 262, 196].forEach((f, i) => tone(f, t + i * .12, .18, .12, 'sine')); },
-    draw()    { if (!on()) return; const t = ctx.currentTime; tone(494, t, .13, .12, 'triangle'); tone(494, t + .18, .2, .12, 'triangle'); },
-    ping()    { if (!on()) return; const t = ctx.currentTime; tone(740, t, .1, .11, 'sine', 950); },
+    move() { play('move'); }, capture() { play('capture'); }, check() { play('check'); },
+    start() { play('start'); }, win() { play('win'); }, lose() { play('lose'); },
+    draw() { play('draw'); }, ping() { play('ping'); },
+    preview(ev, pack) { if (!ensure()) return; (R[pack] || R.wood)[ev](ctx.currentTime); },
     get ctx() { return ctx; },
   };
 })();
 document.addEventListener('pointerdown', () => Snd.unlock(), {once: true, capture: true});
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const CLS = {brilliant:['💎','Бриллиантовые','Бриллиантовый ход'], great:['❗','Отличные','Отличный ход'],
-  best:['⭐','Лучшие','Лучший ход'], good:['✅','Хорошие','Хороший ход'], inaccuracy:['⚠️','Неточности','Неточность'],
-  mistake:['❌','Ошибки','Ошибка'], blunder:['💥','Зевки','Зевок']};
-const SHOW = new Set(['brilliant','great','inaccuracy','mistake','blunder']);
+const CLSM = {
+  brilliant:  {col:'#12a59b', sym:'!!', ru:'Бриллиантовый'},
+  great:      {col:'#3f7fe0', sym:'!',  ru:'Отличный'},
+  best:       {col:'#3f9b2e', sym:'✓',  ru:'Лучший'},
+  good:       {col:'#79ab3d', sym:'✓',  ru:'Хороший'},
+  inaccuracy: {col:'#d99e07', sym:'!?', ru:'Неточность'},
+  mistake:    {col:'#e0741a', sym:'?',  ru:'Ошибка'},
+  blunder:    {col:'#d8413c', sym:'??', ru:'Зевок'},
+};
+const CLS_ORDER = ['brilliant', 'great', 'best', 'good', 'inaccuracy', 'mistake', 'blunder'];
 const anDone = () => !!A && A.status === 'done' && S && S.status === 'finished' && showAn;
 const total = () => (A && A.uci) ? A.uci.length : 0;
 const curPly = () => view === null ? total() : view;
@@ -543,7 +634,7 @@ function placePieces(fen, anim) {
     if (willAnim) {
       el.classList.add('new');
       requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('new')));
-      setTimeout(e => e.classList.remove('new'), 320);
+      setTimeout(e => { if (e) e.classList.remove('new'); }, 320, el);
     }
     next.set(to, {el, ch: m[to]});
   }
@@ -575,36 +666,59 @@ function arrowPts(a, b, t) {
     [st[0] - px * w, st[1] - py * w],
   ];
 }
+function sqCenter(sq) {
+  const f = FILES.indexOf(sq[0]), r = +sq[1];
+  return orient === 'black' ? {x: 7.5 - f, y: r - .5} : {x: f + .5, y: 8.5 - r};
+}
 function drawArrows() {
   const svg = $('arrows');
-  if (!anDone() || !settings.arrows) { svg.replaceChildren(); return; }
-  const v = curPly();
-  const lines = (A.lines && A.lines[v]) || [];
-  const toMove = (A.fens[v].split(' ')[1] === 'w') ? 1 : -1;
-  const q = cp => winProb(toMove * cp);
-  let usable = lines.filter(x => x && x.u);
-  if (usable.length) {                      // вес w приходит с сервера; для старых партий считаем сами
-    const qBest = q(usable[0].c);
-    usable = usable.filter((x, i) => {
-      if (x.w == null) x.w = Math.max(0, 1 - Math.max(0, qBest - q(x.c)) / ARROW_MAX_LOSS);
-      return i === 0 || x.w > 0;
-    });
-  }
-  const K = Math.min(settings.arrowCount || 1, usable.length);
   svg.replaceChildren();
-  if (!K) return;
-  const xy = sq => { const f = FILES.indexOf(sq[0]), r = +sq[1];
-    return orient === 'black' ? {x: 7.5 - f, y: r - .5} : {x: f + .5, y: 8.5 - r}; };
-  for (let i = K - 1; i >= 0; i--) {       // лучшую рисуем последней: она сверху
-    const ln = usable[i];
-    const t = i === 0 ? .30 : .12 + .14 * ln.w;     // толщина по качеству хода
-    const pts = arrowPts(xy(ln.u.slice(0, 2)), xy(ln.u.slice(2, 4)), t);
-    const p = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
-    p.setAttribute('points', pts.map(pt => pt.join(',')).join(' '));
-    p.setAttribute('fill', arrowColor(ln.w, i));
-    p.setAttribute('fill-opacity', i === 0 ? .85 : .45 + .2 * ln.w);
-    svg.append(p);
+  if (!anDone()) return;
+  if (settings.arrows) {
+    const v = curPly();
+    const lines = (A.lines && A.lines[v]) || [];
+    const toMove = (A.fens[v].split(' ')[1] === 'w') ? 1 : -1;
+    const q = cp => winProb(toMove * cp);
+    let usable = lines.filter(x => x && x.u);
+    if (usable.length) {                      // вес w приходит с сервера; для старых партий считаем сами
+      const qBest = q(usable[0].c);
+      usable = usable.filter((x, i) => {
+        if (x.w == null) x.w = Math.max(0, 1 - Math.max(0, qBest - q(x.c)) / ARROW_MAX_LOSS);
+        return i === 0 || x.w > 0;
+      });
+    }
+    const K = Math.min(settings.arrowCount || 1, usable.length);
+    for (let i = K - 1; i >= 0; i--) {       // лучшую рисуем последней: она сверху
+      const ln = usable[i];
+      const t = i === 0 ? .30 : .12 + .14 * ln.w;     // толщина по качеству хода
+      const pts = arrowPts(sqCenter(ln.u.slice(0, 2)), sqCenter(ln.u.slice(2, 4)), t);
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+      p.setAttribute('points', pts.map(pt => pt.join(',')).join(' '));
+      p.setAttribute('fill', arrowColor(ln.w, i));
+      p.setAttribute('fill-opacity', i === 0 ? .85 : .45 + .2 * ln.w);
+      svg.append(p);
+    }
   }
+  // бейдж класса хода — кружок над фигурой, как в Game Review на chess.com
+  const vi = view === null ? total() - 1 : view - 1;
+  if (vi >= 0 && A.moves && A.moves[vi]) drawBadge(svg, A.moves[vi].cls, A.uci[vi].slice(2, 4));
+}
+function drawBadge(svg, cls, sq) {
+  const meta = CLSM[cls]; if (!meta) return;
+  const {x, y} = sqCenter(sq), cy = y - .30, r = .21;
+  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+  c.setAttribute('cx', x); c.setAttribute('cy', cy); c.setAttribute('r', r);
+  c.setAttribute('fill', meta.col); c.setAttribute('fill-opacity', .96);
+  c.setAttribute('stroke', '#fff'); c.setAttribute('stroke-width', .05);
+  svg.append(c);
+  const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+  t.setAttribute('x', x); t.setAttribute('y', cy);
+  t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
+  t.setAttribute('font-size', meta.sym.length > 1 ? .17 : .23);
+  t.setAttribute('font-weight', '800'); t.setAttribute('fill', '#fff');
+  t.setAttribute('font-family', 'system-ui, sans-serif');
+  t.textContent = meta.sym;
+  svg.append(t);
 }
 
 // ============ полоса оценки ============
@@ -697,46 +811,58 @@ function renderAn() {
   const el = $('an'), show = S.status === 'finished' && !!A && showAn;
   el.hidden = !show; $('moves').hidden = show;
   if (!show) return;
-  const p = S.players;
+  const p = S.players, name = c => esc(p[c] ? p[c].name : COLOR_RU[c]);
   let h = '<h3>📊 Анализ партии</h3>';
-  if (A.status === 'queued') h += '<div class="sub">Анализ скоро начнётся…</div>';
-  else if (A.status === 'running') h += `<div class="sub">Анализируем партию… ${Math.round(100 * A.done / A.total)}%</div>`;
-  else if (A.status === 'unavailable') h += '<div class="sub">Анализ не включён: на сервере не найден Stockfish.</div>';
+  if (A.status === 'queued') {
+    h += '<div class="sub">Анализ скоро начнётся…</div><div class="pbar"><i style="width:4%"></i></div>';
+  } else if (A.status === 'running') {
+    h += `<div class="sub">Анализируем партию… ${A.done} из ${A.total} позиций</div>` +
+         `<div class="pbar"><i style="width:${Math.round(100 * A.done / A.total)}%"></i></div>`;
+  } else if (A.status === 'unavailable') h += '<div class="sub">Анализ не включён: на сервере не найден Stockfish.</div>';
   else if (A.status === 'error') h += '<div class="sub">Не удалось проанализировать партию.</div>';
   else {
-    const s = A.summary, name = c => esc(p[c] ? p[c].name : COLOR_RU[c]);
-    h += '<div class="sub">Примерный рейтинг игры в этой партии, а не настоящий рейтинг</div><div class="grid">';
-    h += `<span></span><span class="hd">⚪ ${name('white')}</span><span class="hd">⚫ ${name('black')}</span><span class="lbl">Рейтинг в партии</span>`;
-    for (const c of ['white', 'black']) h += s[c].rating ? `<span class="rt">≈${s[c].rating}</span>` : '<span class="rt na">мало ходов</span>';
-    h += '</div><hr><div class="grid">';
-    for (const k of Object.keys(CLS)) {
-      const a = s.white.counts[k] || 0, b = s.black.counts[k] || 0;
-      if (a || b) h += `<span class="lbl">${CLS[k][0]} ${CLS[k][1]}</span><span class="num">${a}</span><span class="num">${b}</span>`;
+    const s = A.summary;
+    h += '<div class="asum">';
+    for (const c of ['white', 'black']) {
+      const d = s[c];
+      const acc = d.moves >= 4 ? Math.max(1, Math.min(99, Math.round(100 * Math.exp(-d.acpl / 250)))) : null;
+      h += `<div class="acard"><div class="aname">${c === 'white' ? '⚪' : '⚫'} ${name(c)}</div>`;
+      h += d.rating ? `<div class="arate">≈${d.rating}</div>` : '<div class="arate na">мало ходов для рейтинга</div>';
+      h += `<div class="aacc">${acc !== null ? 'точность ≈' + acc + '%' : 'точность —'}</div><div class="achips">`;
+      let any = false;
+      for (const k of CLS_ORDER) { const n = d.counts[k] || 0; if (!n) continue; any = true;
+        h += `<span class="kc" style="background:${CLSM[k].col}">${CLSM[k].sym} ${n}</span>`; }
+      if (!any) h += '<span class="aacc">оценок нет</span>';
+      h += '</div></div>';
     }
     h += '</div>';
-    const v = curPly();
+    h += '<div class="legend">';
+    for (const k of CLS_ORDER) h += `<span class="lg"><i class="dot" style="background:${CLSM[k].col}">${CLSM[k].sym}</i>${CLSM[k].ru}</span>`;
+    h += '</div>';
+    const vi = view === null ? total() - 1 : view - 1;
+    if (vi >= 0 && A.moves && A.moves[vi]) {
+      const m = A.moves[vi], cm = CLSM[m.cls];
+      h += `<div class="cur"><div class="curhead"><span class="pill" style="background:${cm.col}">${cm.sym} ${cm.ru} ход</span>` +
+           `<b>${esc(S.sans[vi])}</b><span class="curev">оценка ${fmtEval(evalCpAt(curPly()))}</span></div>`;
+      const pv = A.pv_sans && A.pv_sans[vi];
+      if (pv) h += `<div class="pvrow">Лучший вариант в позиции: ${esc(pv)}</div>`;
+      if (m.best) h += `<div class="betrow">Лучше было: ${esc(m.best)}</div>`;
+      h += '</div>';
+    }
     h += `<div class="chips"><button class="chip${settings.arrows ? ' on' : ''}" data-tg="arrows">Стрелки</button>` +
          `<button class="chip${settings.evalbar ? ' on' : ''}" data-tg="evalbar">Полоса</button></div>`;
-    h += `<div class="evrow">Позиция ${v} из ${total()} · оценка: <b>${fmtEval(evalCpAt(v))}</b></div>`;
-    const pv = A.pv_sans && A.pv_sans[v];
-    if (pv) h += `<div class="pvrow">Лучший вариант: ${esc(pv)}</div>`;
   }
   h += '<hr><div class="ml">';
   const cur = curPly();
   S.sans.forEach((sn, i) => {
     if (i % 2 === 0) h += `<span class="mn">${i / 2 + 1}.</span>`;
-    const m = A.status === 'done' && A.moves[i], mark = m && SHOW.has(m.cls) ? CLS[m.cls][0] : '';
+    const m = A.status === 'done' && A.moves[i], mark = m ? `<i>${CLSM[m.cls].sym}</i>` : '';
     h += `<span class="mv${m ? ' c-' + m.cls : ''}${view !== null && cur === i + 1 ? ' on' : ''}"` +
-         (A.status === 'done' ? ` data-ply="${i + 1}"` : '') + `>${esc(sn)}${mark}</span> `;
+         (A.status === 'done' ? ` data-ply="${i + 1}"` : '') + `>${mark}${esc(sn)}</span> `;
   });
   h += '</div>';
   if (A.status === 'done') {
-    let note = 'Нажми на ход, стрелки ◀ ▶ или бока доски, чтобы листать партию';
-    if (view !== null && view > 0) {
-      const m = A.moves[view - 1];
-      note = `${esc(S.sans[view - 1])} · ${CLS[m.cls][0]} ${CLS[m.cls][2]}` + (m.best ? ` · лучше было ${esc(m.best)}` : '');
-    }
-    h += `<div class="note">${note}</div>`;
+    h += `<div class="note">${view === 0 ? 'Начальная позиция' : 'Листай партию: ходы в списке, стрелки ◀ ▶ или бока доски'}</div>`;
   }
   el.innerHTML = h;
 }
@@ -978,6 +1104,23 @@ function renderGear() {
     pbox.append(b);
   });
   [...$('s_acount').children].forEach(b => b.classList.toggle('on', +b.dataset.n === (settings.arrowCount || 2)));
+  const sfxBox = $('sfx'); sfxBox.replaceChildren();
+  SFX_EVENTS.forEach(ev => {
+    const row = document.createElement('div'); row.className = 'sfxrow';
+    const lab = document.createElement('span'); lab.textContent = ev.name;
+    const sel = document.createElement('select'); sel.dataset.ev = ev.id;
+    SFX_PACKS.forEach(pk => { const o = document.createElement('option'); o.value = pk.id; o.textContent = pk.name; sel.append(o); });
+    sel.value = (settings.sfx && settings.sfx[ev.id]) || 'wood';
+    sel.addEventListener('change', () => {
+      settings.sfx = settings.sfx || {}; settings.sfx[ev.id] = sel.value; saveSettings();
+      Snd.preview(ev.id, sel.value);
+    });
+    const pv = document.createElement('button'); pv.className = 'pvbtn'; pv.textContent = '▶';
+    pv.title = 'Послушать';
+    pv.addEventListener('click', () => Snd.preview(ev.id, sel.value));
+    row.append(lab, sel, pv);
+    sfxBox.append(row);
+  });
 }
 $('gclose').addEventListener('click', () => { $('gear').hidden = true; });
 $('gear').addEventListener('click', e => { if (e.target === $('gear')) $('gear').hidden = true; });
@@ -1060,6 +1203,22 @@ function connect() {
 new ResizeObserver(() => {
   $('bwrap').style.setProperty('--sqpx', ($('board').clientWidth / 8) + 'px');
 }).observe($('board'));
+
+// Если SVG-набор не отдался (папка pieces не на месте), не показываем пустую доску —
+// тихо возвращаем текстовые фигуры, чтобы игра оставалась играбельной.
+let pieceSetChecked = false;
+function ensurePieceSet() {
+  if (pieceSetChecked || !settings.pieces || settings.pieces === 'text') return;
+  pieceSetChecked = true;
+  const im = new Image();
+  im.onerror = () => {
+    settings.pieces = 'text'; saveSettings();
+    if (orient) buildBoard(orient);
+    if (S) render();
+  };
+  im.src = `pieces/${settings.pieces}/wN.svg`;
+}
+ensurePieceSet();
 
 if (location.search.indexOf('debug=1') >= 0) {
   window.__dbg = {Snd, setView, get state() { return S; }, get A() { return A; }, get settings() { return settings; }};
